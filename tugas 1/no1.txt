@@ -1,0 +1,38 @@
+1. a. int (integer)
+Tipe data bilangan bulat, rentang -32,768 hingga 32,767 (16 bit).
+Contoh: int suhu = 25;
+
+b. unsigned int
+Sama dengan int tetapi hanya positif, rentang 0 hingga 65,535.
+Contoh: unsigned int jarak = 500;
+
+c. long
+Bilangan bulat dengan rentang lebih besar, -2,147,483,648 hingga 2,147,483,647 (32 bit).
+Contoh: long waktu = 100000;
+
+d. unsigned long
+Bilangan bulat positif (32 bit), rentang 0 hingga 4,294,967,295. Sering dipakai untuk fungsi millis().
+Contoh: unsigned long millisCounter = millis();
+
+e. float
+Bilangan pecahan (floating point) dengan 6–7 digit presisi, 32 bit.
+Contoh: float tegangan = 3.14;6. Double
+
+f. double
+Sama dengan float di Arduino UNO (32 bit), tapi di board lain bisa 64 bit.
+Contoh: double pi = 3.14159;
+
+g. char
+Menyimpan 1 karakter ASCII atau angka kecil (-128 sampai 127).
+Contoh: char huruf = 'A';
+
+h. boolean
+Nilai logika, hanya true atau false.
+Contoh: boolean lampu = true;
+
+i. byte
+Menyimpan bilangan 0–255 (8 bit). Lebih hemat memori.
+Contoh: byte nilaiSensor = 200;
+
+j. short
+Menyimpan nilai 16 bit (2 byte) dengan rentang nilai antara -32.768 hingga 32.767.
